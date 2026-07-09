@@ -1,0 +1,49 @@
+* {
+    margin: 5px;
+}
+
+#addButton {
+    height: 50px;
+    width: 50px;
+}
+
+.completeTask {
+    display: flex;
+    margin: 0px;
+    margin-top: 10px;
+}
+
+.taskColumn {
+    height: 20px;
+    width: 125px;
+}
+
+.dateColumn {
+    height: 20px;
+    width: 85px;
+}
+
+.deleteButton {
+    background-color: rgb(170, 4, 4);
+    margin-top: 0px;
+    border: none;
+    color: white;
+    height: 30px;
+    width: 75px;
+}
+
+#addButton {
+    background-color: green;
+    color: white;
+    border: none;
+    height: 30px;
+    width: 75px;
+}
+
+#taskInput {
+    height: 25px;
+}
+
+#dateInput {
+    height: 25px;
+}
